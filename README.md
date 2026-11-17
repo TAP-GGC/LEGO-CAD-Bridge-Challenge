@@ -4,7 +4,7 @@
 <p align="center">
   <img alt="Lego CAD bridge Challenge logo" src="media/logos/LEGO CAD Bridge Challenge.png" width="" height="350" />
   <h1 align="center">LEGO CAD Bridge Challenge — Design It. Build It. Test It.</h1>
-  <p align="center">A project for ... by XXXXXX team ... </p>
+  <p align="center">A project for K-12 Students... by Super Tech Bros team ... </p>
 </p>
 <!-- the emojis are not set in stone! If you'd like you can remove them entirely or select your own from https://gist.github.com/rxaviers/7360908 you are welcome to -->
 
