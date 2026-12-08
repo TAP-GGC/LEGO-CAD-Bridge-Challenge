@@ -80,11 +80,12 @@ Although bridge building is the primary challenge, the project is flexible. The 
 By participating, students gain an introduction to CAD, practice basic 3D modeling skills, develop creativity and problem-solving abilities, and learn how digital designs can be used to create real-world objects. The overall goal is to make technology and CAD more approachable through an activity that is interactive, familiar, and fun.
 ## :memo: Publications
 <!-- team members, then professors/advisors. "Name of Publication", event, month and day, year, Georgia Gwinnett College. -->
-
+[CCSC Poster]
+[CCSC Abstract]
 
 ## :open_hands: Outreach
-
-
+TAP Expo, October 1, 2026 - Georgia Gwinnett College: to promote the IT field and encourage college students to sign up for TAP.
+CREATES Oct. 13th - The CREATES Conference showcases GGC students' academic research, experiential learning and creativity.
 
 ## :mag_right: Similar Projects
 <i>None </i> 
