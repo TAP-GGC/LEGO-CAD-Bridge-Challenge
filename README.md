@@ -125,18 +125,15 @@ By participating, students gain an introduction to CAD, practice basic 3D modeli
 ## Usage
 <i> Describe HOW to use your game. </i> 
 Example: 
-1. Press the Left arrow key to move to the left.
-2. Press the Right arrow key to move to the right.
-3. Press the Up arrow key to move up.
-4. Press the Down arrow key to move down.
-5. You may also replace the arrow keys with a Makey Makey. 
+1. Select a LEGO piece from the parts library to add it to your workspace.
+2. Click and drag a piece to select and move it around the workspace.
+3. Use the rotation tool to change the direction or orientation of a selected piece.
+4. Duplicate pieces to add more LEGO bricks to your design.
+5. Continue adding, moving, rotating, and arranging pieces until you have created your desired structure.
+6. Use the camera controls to view your design from different angles.
+7. Make any necessary changes to your design before recreating it with physical LEGO bricks. 
 
 ## Short Demo Instructions 
-[Demo Video on how to install and play our game](https://youtu.be/mA80Aa55t-U)
 
 ## Workshop Instructions 
-[Click here to view workshop walkthrough pdf file](/documents/tutorial%20materials/Scratch%20Workshop%20Walkthrough.pdf)
-
-[Our Game Workshop Video](https://youtu.be/Mtsre0iMStM)
-
-
+[Click here to view workshop walkthrough pdf file]
