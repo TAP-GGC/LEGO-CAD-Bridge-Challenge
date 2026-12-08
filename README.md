@@ -127,8 +127,6 @@ CREATES Oct. 13th - The CREATES Conference showcases GGC students' academic rese
 [Click here to view instructions](https://github.com/user-attachments/files/36013330/Physical.Building.and.Bridge.Testing.pdf)
 
 ## Usage
-<i> Describe HOW to use your game. </i> 
-Example: 
 1. Select a LEGO piece from the parts library to add it to your workspace.
 2. Click and drag a piece to select and move it around the workspace.
 3. Use the rotation tool to change the direction or orientation of a selected piece.
