@@ -87,6 +87,7 @@ Daniel Henig, Elijah Bell, Ephraim Darkey, Dr.Doloc- Mihu, Dr.Robertson, "CCSC C
 
 ## :open_hands: Outreach
 TAP Expo, October 1, 2026 - Georgia Gwinnett College: to promote the IT field and encourage college students to sign up for TAP.
+
 CREATES Oct. 13th - The CREATES Conference showcases GGC students' academic research, experiential learning and creativity.
 
 ## :mag_right: Similar Projects
