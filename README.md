@@ -107,21 +107,20 @@ By participating, students gain an introduction to CAD, practice basic 3D modeli
 
 ## Project Setup/Installation 
 
-## Opening the Mecabricks Workshop page 
+### Opening the Mecabricks Workshop page 
 [Click here to view instructions](https://github.com/user-attachments/files/36011747/Opening.Mecabricks.Workshop.pdf)
 
-## Navigating the Mecabrcks Workshop
+### Navigating the Mecabrcks Workshop
 [Click here to view instructions](https://github.com/user-attachments/files/36011957/Navigating.the.Mecabricks.Workspace.pdf)
 
-## Adding and Editing LEGO pieces
+### Adding and Editing LEGO pieces
 [Click here to view instructions](https://github.com/user-attachments/files/36013190/Adding.and.Editing.LEGO.Pieces.pdf)
 
 ### Creating a Digital LEGO bridge
 [Click here to view instructions](https://github.com/user-attachments/files/36013225/Creating.a.Digital.LEGO.Bridge.pdf)
 
-##
-
-
+### Physical Building and Bridge Testing
+[Click here to view instructions](https://github.com/user-attachments/files/36013330/Physical.Building.and.Bridge.Testing.pdf)
 
 ## Usage
 <i> Describe HOW to use your game. </i> 
