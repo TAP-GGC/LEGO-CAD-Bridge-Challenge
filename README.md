@@ -77,9 +77,10 @@ The final section focuses on testing and improvement. Students test their comple
 
 Although bridge building is the primary challenge, the project is flexible. The difficulty, building requirements, materials, and even the type of structure can be changed to suit different classrooms and learning objectives. For example, the same approach could be used to design towers, buildings, or other 3D structures.
 
-By participating, students gain an introduction to CAD, practice basic 3D modeling skills, develop creativity and problem-solving abilities, and learn how digital designs can be used to create real-world objects. The overall goal is to make technology and CAD more approachable through an activity that is interactive, familiar, and fun.## :memo: Publications
+By participating, students gain an introduction to CAD, practice basic 3D modeling skills, develop creativity and problem-solving abilities, and learn how digital designs can be used to create real-world objects. The overall goal is to make technology and CAD more approachable through an activity that is interactive, familiar, and fun.
+## :memo: Publications
 <!-- team members, then professors/advisors. "Name of Publication", event, month and day, year, Georgia Gwinnett College. -->
-1. Team Member, Team Member, Team Member, John Doe, Jane Doe. "A Real Fake Workshop", Fake Event, April 1, 2024, Georgia Gwinnett College.  
+1.   
 
 ## :open_hands: Outreach
 <i>List the outreach events your team has participated in. </i>
