@@ -96,7 +96,7 @@ Example:
 <i>
 <!-- be sure to use the alt text feature in case anybody viewing your repo is using  screen reader! you want your workshop to be as accessible as possible -->
 <p align="center">
-  <img alt="Scratch Logo" src = "media/technology/scratch logo.png" width="200" height="200"/>
+  <img alt="MecraBricks" src = "media/technology/scratch logo.png" width="200" height="200"/>
 </p>
 
 * [Scratch](https://scratch.mit.edu/) is a block-based programming language developed by the MIT Media Lab as an education tool for children to learn computing in a fun and interactive way.
@@ -104,7 +104,7 @@ Example:
 * Explain why your team chose this technology for this workshop.
 
 <p align="center">
-<img src = "media/technology/block-based language.png" width ="400" height="200">
+<img src = "media/logos/Copy of K-.png" width ="400" height="200">
 </p>
 
 ## Project Setup/Installation 
