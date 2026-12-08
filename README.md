@@ -107,17 +107,15 @@ By participating, students gain an introduction to CAD, practice basic 3D modeli
 
 ## Project Setup/Installation 
 
-### Opening a blank Scratch page 
-[Click here to view instructions][Opening Mecabricks Workshop.pdf](https://github.com/user-attachments/files/36011747/Opening.Mecabricks.Workshop.pdf)
+### Opening the Mecabricks Workshop page 
+[Click here to view instructions](https://github.com/user-attachments/files/36011747/Opening.Mecabricks.Workshop.pdf)
 
-[Video with Scratch instructions](https://youtu.be/v-GUbj7DMEE)
+## Navigating the Mecabrcks Workshop
+[Click here to view instructions](https://github.com/user-attachments/files/36011957/Navigating.the.Mecabricks.Workspace.pdf)
 
-<!-- if your project uses scratch, you can reuse any of these instructions (be sure to include CS First alternatives) -->
-## CS First Installation Walkthrough
-[Click here to view instructions](/documents/tutorial%20materials/CS%20FIRST/CS%20First%20Walkthrough.md)
+### Adding  
+[Click here to view instructions][Adding and Editing LEGO Pieces.pdf](https://github.com/user-attachments/files/36011974/Adding.and.Editing.LEGO.Pieces.pdf)
 
-### Getting to the game 
-[Click here to view instructions](/documents/tutorial%20materials/Getting%20to%20the%20Game.md)
 
 ## Usage
 <i> Describe HOW to use your game. </i> 
