@@ -49,13 +49,13 @@ https://github.com/user-attachments/assets/e5b3b77d-c59e-4171-b0a3-a88241183da4
 ## :pencil2: Team:Super Tech Bros
 
 <!-- Use the team photo of your choice once youve uploaded it to the team photo folder within the media folder -->
-<img alt="art featuring batman, wonder woman, and superman" src = "media/team photos/Team Photo.JPG" width="" height="300">
+<img alt="TAP expo group photo" src = "media/team photos/github_group_Photo.jpg" width="" height="300">
 
 > (From left to right: )
 <!-- replace with full names of your team members -->
 
-* Daniel Henig
 * Elijah Bell
+* Daniel Henig
 * Ephraim Darkey
 
 ## :mortar_board: Advisors
