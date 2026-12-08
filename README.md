@@ -96,7 +96,7 @@ Example:
 <i>
 <!-- be sure to use the alt text feature in case anybody viewing your repo is using  screen reader! you want your workshop to be as accessible as possible -->
 <p align="center">
-  <img alt="MecraBricks" src = "media/logos/Copy of K-png" width="200" height="200" rotate="90"/>
+  <img alt="MecraBricks" src = "media/logos/Copy of K-.png" width="200" height="200" rotate="90"/>
 </p>
 
 * [Scratch](https://scratch.mit.edu/) is a block-based programming language developed by the MIT Media Lab as an education tool for children to learn computing in a fun and interactive way.
