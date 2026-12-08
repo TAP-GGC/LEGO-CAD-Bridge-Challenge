@@ -65,9 +65,19 @@ https://github.com/user-attachments/assets/e5b3b77d-c59e-4171-b0a3-a88241183da4
 
 
 ## :page_with_curl: Project Description
-A more thorough description of your project. Not a full walkthrough, but describe the different sections of your project and the gist of what participants will be doing when interacting with it and what they'll learn.
+The LEGO CAD Bridge Challenge is an interactive STEM project designed to introduce students to the fundamentals of Computer-Aided Design (CAD) through digital LEGO modeling and hands-on building. The project is divided into several sections that guide participants from learning the basics of digital design to creating, building, and testing their own structures.
 
-## :memo: Publications
+The first section introduces participants to CAD and Mecabricks Workshop, the browser-based 3D LEGO modeling platform used throughout the activity. Students become familiar with the digital workspace and learn how to select, move, rotate, duplicate, and arrange LEGO pieces to create a 3D design. This gives them an opportunity to explore how computers can be used to design and modify objects before physically building them.
+
+Next, participants move into the design section, where they work individually or in pairs to create a LEGO bridge using Mecabricks. They are given a building challenge with guidelines that can be adjusted based on their age, experience, and skill level. The goal is to encourage creativity and problem-solving while allowing students to experiment with different designs and arrangements of LEGO pieces.
+
+In the physical building section, participants use real LEGO bricks to recreate the designs they developed digitally. This helps them understand the connection between a digital model and a physical object, while also giving them a chance to see how their designs translate outside the computer.
+
+The final section focuses on testing and improvement. Students test their completed bridges to see how much weight they can support, compare the results with their expectations, and consider what they might change to improve their designs. This encourages experimentation and shows that designing something often involves testing, identifying weaknesses, and making adjustments.
+
+Although bridge building is the primary challenge, the project is flexible. The difficulty, building requirements, materials, and even the type of structure can be changed to suit different classrooms and learning objectives. For example, the same approach could be used to design towers, buildings, or other 3D structures.
+
+By participating, students gain an introduction to CAD, practice basic 3D modeling skills, develop creativity and problem-solving abilities, and learn how digital designs can be used to create real-world objects. The overall goal is to make technology and CAD more approachable through an activity that is interactive, familiar, and fun.## :memo: Publications
 <!-- team members, then professors/advisors. "Name of Publication", event, month and day, year, Georgia Gwinnett College. -->
 1. Team Member, Team Member, Team Member, John Doe, Jane Doe. "A Real Fake Workshop", Fake Event, April 1, 2024, Georgia Gwinnett College.  
 
