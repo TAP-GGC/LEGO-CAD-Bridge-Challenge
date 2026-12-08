@@ -80,12 +80,9 @@ Although bridge building is the primary challenge, the project is flexible. The 
 By participating, students gain an introduction to CAD, practice basic 3D modeling skills, develop creativity and problem-solving abilities, and learn how digital designs can be used to create real-world objects. The overall goal is to make technology and CAD more approachable through an activity that is interactive, familiar, and fun.
 ## :memo: Publications
 <!-- team members, then professors/advisors. "Name of Publication", event, month and day, year, Georgia Gwinnett College. -->
-1.   
+
 
 ## :open_hands: Outreach
-<i>List the outreach events your team has participated in. </i>
-
-Example:
 
 
 
@@ -99,20 +96,19 @@ Example:
   <img alt="MecraBricks" src = "media/logos/Copy of K-.png" width="200" height="200" rotate="90"/>
 </p>
 
-* [Scratch](https://scratch.mit.edu/) is a block-based programming language developed by the MIT Media Lab as an education tool for children to learn computing in a fun and interactive way.
-* Scratch has drag-and-drop interfaces. Unlike text-based programming language like Java or C where you physically type every line of code, in Scratch, you can drag and drop pre-made codes and organize them into an algorithm. It's like solving a jigsaw puzzle!
-* Explain why your team chose this technology for this workshop.
+* Mecabricks Workshop is a browser-based 3D modeling platform that allows users to digitally create, assemble, and modify LEGO structures. It provides a virtual LEGO environment where participants can experiment with different designs before building them physically.
+
+* Mecabricks uses an interactive workspace with digital LEGO pieces that users can select, move, rotate, duplicate, and arrange to create 3D models. This allows students to explore basic CAD concepts without needing prior experience with professional design software.
+
+* Our team chose Mecabricks because LEGO is familiar and approachable for students, making it an effective way to introduce CAD fundamentals. Its digital building environment connects computer-based design with physical construction, allowing participants to create a model, recreate it with real LEGO bricks, and test their designs.
 
 <p align="center">
 </p>
 
 ## Project Setup/Installation 
-<i> This section is dedicated to linking to .md files in your documents/tutorial/ folder that will contain instructions on installation
-
-Your repo doesn't have to have every section used below. This is just an example so you can get an idea of what your own repo should look like</i>
 
 ### Opening a blank Scratch page 
-[Click here to view instructions](/documents/tutorial%20materials/Opening%20a%20blank%20Scratch%20page.md)
+[Click here to view instructions][Opening Mecabricks Workshop.pdf](https://github.com/user-attachments/files/36011747/Opening.Mecabricks.Workshop.pdf)
 
 [Video with Scratch instructions](https://youtu.be/v-GUbj7DMEE)
 
