@@ -135,6 +135,10 @@ CREATES Oct. 13th - The CREATES Conference showcases GGC students' academic rese
 6. Use the camera controls to view your design from different angles.
 7. Make any necessary changes to your design before recreating it with physical LEGO bricks. 
 
+## Materials
+Legos 
+Computer 
+Weights
 ## Short Demo Instructions 
 
 ## Workshop Instructions 
