@@ -1,18 +1,18 @@
 <!-- height or width of logo may be adjusted -->
-<!-- This section is where you will replace the link to your transparent logo, the title of your project, and the very short desciptor of your project -->
+<!-- This section is where you will replace the link to your transparent logo, the title of your project, and the very short descriptor of your project -->
 <!-- If you used Canva to make your icon and don't want to pay for a background remover, you can use the website https://www.remove.bg/ to do so -->
 <p align="center">
   <img alt="Lego CAD bridge Challenge logo" src="media/logos/LEGO CAD Bridge Challenge.png" width="" height="350" />
   <h1 align="center">LEGO CAD Bridge Challenge — Design It. Build It. Test It.</h1>
-  <p align="center">A project for K-12 Students... by Super Tech Bros team ... </p>
+  <p align="center">A project by Super Tech Bros team </p>
 </p>
 <!-- the emojis are not set in stone! If you'd like you can remove them entirely or select your own from https://gist.github.com/rxaviers/7360908 you are welcome to -->
 
 ## :loudspeaker: About
-The objective of this workshop is to introduce participants to the basics of Computer-Aided Design (CAD) through an interactive LEGO building challenge. Participants will learn how to create and modify digital LEGO models using Mecabricks before bringing their designs to life with physical LEGO bricks. ...
+The objective of this workshop is to introduce participants to the basics of Computer-Aided Design (CAD) through an interactive LEGO building challenge. Participants will learn how to create and modify digital LEGO models using Mecabricks before bringing their designs to life with physical LEGO bricks.
 <!-- You can look at other TAP projects if you need a better idea of how to describe your workshops objectives -->
 
-This workshop has participants work individually or in pairs to design a LEGO bridge, build their design, and test how much weight it can hold. Through this process, participants explore digital design, creativity, problem-solving, and the connection between computer models and real-world objects....
+This workshop has participants work individually or in pairs to design a LEGO bridge, build their design, and test how much weight it can hold. Through this process, participants explore digital design, creativity, problem-solving, and the connection between computer models and real-world objects.
 
 ## :bulb: Project Information
 <!-- 
@@ -23,7 +23,7 @@ Your Options for target audience:
   - K-12
   - Non-Stem
   - Undergraduate
-You can select from a range of audiences or a single auidience. Examples: 
+You can select from a range of audiences or a single audience. Examples: 
     Middle School - College 
     High School - College
     K-12
@@ -38,11 +38,10 @@ You can select from a range of audiences or a single auidience. Examples:
 * [Technology Ambassador Program](https://tapggc.org/) <b>(TAP)</b> is a project-based class that provides a collaborative environment for students to work with their fellow classmates on a semester-long project using technologies of their choice. TAP strives to increase participation in IT through numerous outreach activities and workshops that are designed to showcase the creative and fun side of technology.
 <!-- Commercial Video stored in the Media folder will be linked here -->
 
-[Commercial Video] 
 
-https://github.com/user-attachments/assets/e5b3b77d-c59e-4171-b0a3-a88241183da4
-
-
+### Commercial Video 
+Click the image below to watch a 30 second commercial for the project <br> <br>
+[<img align="center" src= "media/LegoCommercialImage.png" width="400" height="">](https://archive.org/details/lego-commercial-tap)
 
 <!-- videos can also be dragged and dropped into markdown files if you want them embedded -->
 
