@@ -92,7 +92,7 @@ By participating, students gain an introduction to CAD, practice basic 3D modeli
 <i>None </i> 
 
 ## :computer: Technology
-<i>
+
 <!-- be sure to use the alt text feature in case anybody viewing your repo is using  screen reader! you want your workshop to be as accessible as possible -->
 <p align="center">
   <img alt="MecraBricks" src = "media/logos/Copy of K-.png" width="200" height="200" rotate="90"/>
@@ -134,9 +134,10 @@ By participating, students gain an introduction to CAD, practice basic 3D modeli
 7. Make any necessary changes to your design before recreating it with physical LEGO bricks. 
 
 ## Materials
-Legos 
-Computer 
-Weights
+* Legos 
+* Computer 
+* Weights
+
 ## Short Demo Instructions 
 
 ## Workshop Instructions 
