@@ -60,7 +60,7 @@ Click the image below to watch a 30 second commercial for the project <br> <br>
 ## :mortar_board: Advisors
 <!-- name of the two professors overseeing your TAP class -->
 * Dr. Cindy Robertson
-* Dr. Anca Doloc Mihu
+* Dr. Anca Doloc-Mihu
 
 
 ## :page_with_curl: Project Description
@@ -77,17 +77,16 @@ The final section focuses on testing and improvement. Students test their comple
 Although bridge building is the primary challenge, the project is flexible. The difficulty, building requirements, materials, and even the type of structure can be changed to suit different classrooms and learning objectives. For example, the same approach could be used to design towers, buildings, or other 3D structures.
 
 By participating, students gain an introduction to CAD, practice basic 3D modeling skills, develop creativity and problem-solving abilities, and learn how digital designs can be used to create real-world objects. The overall goal is to make technology and CAD more approachable through an activity that is interactive, familiar, and fun.
+
 ## :memo: Publications
 <!-- team members, then professors/advisors. "Name of Publication", event, month and day, year, Georgia Gwinnett College. -->
-Daniel Henig, Elijah Bell, Ephraim Darkey, Dr.Doloc- Mihu, Dr.Robertson, "CCSC Conference", October 24th, 2026, Georgia Gwinnett College.
-
-[CCSC Poster]
-[CCSC Abstract]
+1. Daniel Henig, Elijah Bell, Ephraim Darkey, Dr. Doloc-Mihu, Dr.Robertson, "LEGO CAD Bridge Challenge", [Consortium for Computing Sciences in Colleges: Southeastern](https://www.ccsc.org/southeastern/conference.php?year=2026) (CCSC:SE 2026), October 23-24, 2026, East Tennessee State University, TN, USA.  [Poster](documents/publications/poster-4-Lego.pdf), [Abstract](documents/publications/abstract3-LEGO.pdf).
+2. Daniel Henig, Elijah Bell, Ephraim Darkey, Dr. Doloc-Mihu, Dr.Robertson, "LEGO CAD Bridge Challenge", CREATES Conference, GGC, Oct. 13th. The CREATES Conference showcases GGC students' academic research, experiential learning, and creativity at GGC.
 
 ## :open_hands: Outreach
-TAP Expo, October 1, 2026 - Georgia Gwinnett College: to promote the IT field and encourage college students to sign up for TAP.
-
-CREATES Oct. 13th - The CREATES Conference showcases GGC students' academic research, experiential learning and creativity.
+1. <b>Tap Expo</b>, Oct 8, 2026, Georgia Gwinnett College: To promote the IT field and the TAP program to college students.
+2. <b>Super Saturday Series (S3) </b>, Oct 17, 2026, Georgia Gwinnett College: for middle school students to promote IT and STEM career.
+3. <b>Class Workshops</b>, October 29th, November 3rd, November 10th, 2026, Georgia Gwinnett College: to promote IT field to non-IT college students.
 
 ## :mag_right: Similar Projects
 <i>None </i> 
