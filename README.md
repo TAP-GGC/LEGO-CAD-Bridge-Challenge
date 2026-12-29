@@ -109,17 +109,11 @@ By participating, students gain an introduction to CAD, practice basic 3D modeli
 
 ## Project Setup/Installation 
 
-* <b>Opening the Mecabricks Workshop page</b>: [Click here to view instructions](documents/tutorial%20materials/Opening.Mecabricks.Workshop.pdf)
-* <b>Navigating the Mecabricks Workshop</B>: [Click here to view instructions](documents/tutorial%20materials/Navigating%20the%20Mecabricks%20Workspace.pdf)
-
-### Adding and Editing LEGO pieces
-[Click here to view instructions](https://github.com/user-attachments/files/36013190/Adding.and.Editing.LEGO.Pieces.pdf)
-
-### Creating a Digital LEGO bridge
-[Click here to view instructions](https://github.com/user-attachments/files/36013225/Creating.a.Digital.LEGO.Bridge.pdf)
-
-### Physical Building and Bridge Testing
-[Click here to view instructions](https://github.com/user-attachments/files/36013330/Physical.Building.and.Bridge.Testing.pdf)
+1. Open the Mecabricks Workshop page: [Click here to view instructions](documents/tutorial%20materials/Opening.Mecabricks.Workshop.pdf)
+2. Navigate to the Mecabricks Workshop: [Click here to view instructions](documents/tutorial%20materials/Navigating%20the%20Mecabricks%20Workspace.pdf)
+3. Add and edit LEGO pieces: [Click here to view instructions](documents/tutorial%20materials/Adding%20and%20Editing%20LEGO%20Pieces.pdf)
+4. Create a Digital LEGO bridge: [Click here to view instructions](documents/tutorial%20materials/Creating%20a%20Digital%20LEGO%20Bridge.pdf)
+5. Build and test the bridge: [Click here to view instructions](documents/tutorial%20materials/Physical%20Building%20and%20Bridge%20Testing.pdf)
 
 ## Usage
 1. Select a LEGO piece from the parts library to add it to your workspace.
