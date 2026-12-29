@@ -85,7 +85,7 @@ By participating, students gain an introduction to CAD, practice basic 3D modeli
 
 ## :open_hands: Outreach
 1. <b>Tap Expo</b>, Oct 8, 2026, Georgia Gwinnett College: To promote the IT field and the TAP program to college students.
-2. <b>Super Saturday Series (S3) </b>, Oct 17, 2026, Georgia Gwinnett College: for middle school students to promote IT and STEM career.
+2. <b>Super Saturday Series (S3) </b>, Oct 17, 2026, Georgia Gwinnett College: for middle school students to promote IT and STEM career. Presentation slides: [PDF](documents/workshop%20materials/TAP_S3_Presentation.pdf), [PowerPoint](documents/workshop%20materials/TAP_S3_Presentation.pptx)
 3. <b>Class Workshops</b>, October 29th, November 3rd, November 10th, 2026, Georgia Gwinnett College: to promote IT field to non-IT college students.
 
 ## :mag_right: Similar Projects
@@ -129,7 +129,12 @@ By participating, students gain an introduction to CAD, practice basic 3D modeli
 * Computer 
 * Weights
 
-## Short Demo Instructions 
+## Short Demo Instructions
+Click the image below to watch a demo for the project <br>
+[<img align="center" src= "media/LegoDemolImage.png" width="400" height="">](https://archive.org/details/lego-demo-tap )
 
-## Workshop Instructions 
-[Click here to view workshop walkthrough pdf file]
+##  Workshop instructions
+Workshop Presentation Slides [PDF](documents/workshop%20materials/LEGO%20CAD%20bridge%20challenge%20ppt.pdf), [PowerPoint](<./documents/workshop materials/LEGO CAD bridge challenge ppt.pptx>)
+
+
+
