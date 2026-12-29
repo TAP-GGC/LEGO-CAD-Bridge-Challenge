@@ -131,7 +131,7 @@ By participating, students gain an introduction to CAD, practice basic 3D modeli
 
 ## Short Demo Instructions
 Click the image below to watch a demo for the project <br>
-[<img align="center" src= "media/LegoDemolImage.png" width="400" height="">](https://archive.org/details/lego-demo-tap )
+[<img align="center" src= "media/LegoDemoImage.png" width="400" height="">](https://archive.org/details/lego-demo-tap )
 
 ##  Workshop instructions
 Workshop Presentation Slides [PDF](documents/workshop%20materials/LEGO%20CAD%20bridge%20challenge%20ppt.pdf), [PowerPoint](<./documents/workshop materials/LEGO CAD bridge challenge ppt.pptx>)
